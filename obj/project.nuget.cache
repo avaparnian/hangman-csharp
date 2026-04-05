@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "1ZpZ7gUARBA=",
+  "dgSpecHash": "HFAnGQ1DKQ8=",
   "success": true,
-  "projectFilePath": "/Users/ava/Documents/Projects/C#/Hangman/Hangman/Hangman.csproj",
+  "projectFilePath": "/Users/ava/Documents/Projects/C#/hangman-csharp/Hangman.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

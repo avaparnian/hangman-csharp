@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/ava/Documents/Projects/C#/Hangman/Hangman/Hangman.csproj",
+      "projectUniqueName": "/Users/ava/Documents/Projects/C#/hangman-csharp/Hangman.csproj",
       "projectName": "Hangman",
-      "projectPath": "/Users/ava/Documents/Projects/C#/Hangman/Hangman/Hangman.csproj",
+      "projectPath": "/Users/ava/Documents/Projects/C#/hangman-csharp/Hangman.csproj",
       "packagesPath": "/Users/ava/.nuget/packages/",
-      "outputPath": "/Users/ava/Documents/Projects/C#/Hangman/Hangman/obj/",
+      "outputPath": "/Users/ava/Documents/Projects/C#/hangman-csharp/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/ava/.nuget/NuGet/NuGet.Config"
